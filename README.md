@@ -4,14 +4,14 @@
 
 本攻略汇总了国内最稳的 **Claude 官方直充月卡** 与 **iOS 渠道 Claude Max 5x/20x CDK 自动充值** 方案，**开通不成功退款**，让你省心用上最强编程 AI。
 
-> 🛒 **快速直达**：👉 **[点击进入 mChen AI军火库（mchenhub.me）查看 Claude 实时库存与下单](https://mchenhub.me/)**
+> 🛒 **快速直达**：👉 **[点击进入 mChen AI军火库（mchenhub.me）查看 Claude 实时库存与下单](https://mchenhub.me?from=61353/)**
 
 ## 一、Claude 全系在售套餐价格表
 
 | 商品名称 | 参考价 | 交付方式 | 核心亮点与保障 | 购买入口 |
 | --- | --- | --- | --- | --- |
-| Claude Pro 官方直充月卡 | **¥155.00** | 自动发货 | 官方正规直充，风控变低，**不成功退款**（下单前请看清商品介绍） | [立即下单](https://mchenhub.me/) |
-| Claude MAX 5x / 20x 官方订阅 | **¥820.00** | 自动发货 | **iOS 渠道官方订阅**到你账号，CDK 自动充值，**不成功退款** | [立即下单](https://mchenhub.me/) |
+| Claude Pro 官方直充月卡 | **¥155.00** | 自动发货 | 官方正规直充，风控变低，**不成功退款**（下单前请看清商品介绍） | [立即下单](https://mchenhub.me?from=61353/) |
+| Claude MAX 5x / 20x 官方订阅 | **¥820.00** | 自动发货 | **iOS 渠道官方订阅**到你账号，CDK 自动充值，**不成功退款** | [立即下单](https://mchenhub.me?from=61353/) |
 
 ## 二、怎么选不踩坑？
 
@@ -26,7 +26,7 @@
 - **安全提醒**：建议注册账号后下单；游客下单时联系方式请勿少于 11 位（建议填手机号），防止卡密被恶意扫号。
 - **网络环境建议**：使用海外 AI 服务建议保持干净稳定的美国/日本等支持地区 IP，开启全局代理，避免一号多环境频繁切换。
 
-👉 **立即前往下单**：[mChen AI军火库（https://mchenhub.me/）](https://mchenhub.me/)
+👉 **立即前往下单**：[mChen AI军火库（https://mchenhub.me?from=61353/）](https://mchenhub.me?from=61353/)
 
 ### 🔍 搜索关键词
 > `Claude Pro 国内购买` `Claude Pro 代充` `Claude Pro 官方直充` `Claude Max 5x 充值` `Claude Max 20x 代充` `Claude Code 订阅` `Claude iOS 渠道充值` `Claude 不成功退款` `Claude 防封号` `mchenhub.me`
