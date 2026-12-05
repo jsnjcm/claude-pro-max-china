@@ -31,3 +31,12 @@
 ### 适用场景与选型建议
 
 本指南适合需要在国内稳定开通 **Claude Pro 官方直充月卡** 或 **Claude Max 5x / 20x（iOS 渠道 CDK 自动充值）** 的用户，尤其面向高频使用 **Claude Code**、Claude Opus / Sonnet 进行长上下文开发、希望降低自行绑卡封号风险并获得**开通不成功全额退款**保障的开发者。
+
+## 相关推荐
+
+- [海外 AI 与会员订阅全系导航（mChen AI 军火库主页）](https://github.com/jsnjcm/jsnjcm)
+- [Claude Pro / Claude Max 结构化对比与防风控完整攻略](https://github.com/jsnjcm/claude-pro-china)
+- [AI 会员全系购买总攻略（Gemini / ChatGPT / Claude / Grok / 视频工具）](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
+- [ChatGPT Plus / Pro 200 美刀 / Codex 点数充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
+- [Google AI Pro / Gemini Pro 国内购买与代充全攻略](https://github.com/jsnjcm/gemini-pro-china)
+- [Grok · X（推特）· Cursor 三合一会员开通攻略](https://github.com/jsnjcm/grok-x-cursor-china)
