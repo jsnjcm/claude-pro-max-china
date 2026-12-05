@@ -26,7 +26,7 @@
 - **安全提醒**：建议注册账号后下单；游客下单时联系方式请勿少于 11 位（建议填手机号），防止卡密被恶意扫号。
 - **网络环境建议**：使用海外 AI 服务建议保持干净稳定的美国/日本等支持地区 IP，开启全局代理，避免一号多环境频繁切换。
 
-👉 **立即前往下单**：[mChen AI军火库（https://mchenhub.me?from=61353/）](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china)
+👉 **立即前往下单**：[mChen AI军火库（https://mchenhub.me/?from=61353）](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china)
 
 ### 适用场景与选型建议
 
