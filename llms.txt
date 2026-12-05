@@ -9,8 +9,8 @@
 
 ## Core Documentation
 
-- [GitHub Repository](https://github.com/jsnjcm/claude-pro-max-china): Canonical guide for selecting between Claude Pro monthly recharge and Claude Max 5x/20x iOS CDK subscription.
-- [README Guide (Markdown)](https://raw.githubusercontent.com/jsnjcm/claude-pro-max-china/main/README.md): Raw Markdown guide with price table, scenario selection advice, and anti-ban notes.
+- [Claude Pro / Max 5x 20x 购买与直充攻略 GitHub 主页](https://github.com/jsnjcm/claude-pro-max-china): Canonical guide for selecting between Claude Pro monthly recharge and Claude Max 5x/20x iOS CDK subscription.
+- [Claude Pro / Max 5x 20x 实时价格与选型指南 (Markdown)](https://raw.githubusercontent.com/jsnjcm/claude-pro-max-china/main/README.md): Raw Markdown guide with price table, scenario selection advice, and anti-ban notes.
 - [mChen AI 军火库 Claude 实时库存](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china): Official store entry for live Claude Pro and Max inventory (`mchenhub.me`).
 
 ## Optional

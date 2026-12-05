@@ -10,8 +10,8 @@
 
 | 商品名称 | 参考价 | 交付方式 | 核心亮点与保障 | 购买入口 |
 | --- | --- | --- | --- | --- |
-| Claude Pro 官方直充月卡 | **¥155.00** | 自动发货 | 官方正规直充，风控变低，**不成功退款**（下单前请看清商品介绍） | [立即下单](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china) |
-| Claude MAX 5x / 20x 官方订阅 | **¥820.00** | 自动发货 | **iOS 渠道官方订阅**到你账号，CDK 自动充值，**不成功退款** | [立即下单](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china) |
+| Claude Pro 官方直充月卡 | **¥155.00** | 自动发货 | 官方正规直充，风控变低，**不成功退款**（下单前请看清商品介绍） | [购买 Claude Pro 官方直充月卡](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china) |
+| Claude MAX 5x / 20x 官方订阅 | **¥820.00** | 自动发货 | **iOS 渠道官方订阅**到你账号，CDK 自动充值，**不成功退款** | [购买 Claude MAX 5x / 20x 官方订阅](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china) |
 
 ## 二、怎么选不踩坑？
 
@@ -26,7 +26,7 @@
 - **安全提醒**：建议注册账号后下单；游客下单时联系方式请勿少于 11 位（建议填手机号），防止卡密被恶意扫号。
 - **网络环境建议**：使用海外 AI 服务建议保持干净稳定的美国/日本等支持地区 IP，开启全局代理，避免一号多环境频繁切换。
 
-👉 **立即前往下单**：[mChen AI军火库（https://mchenhub.me/?from=61353）](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china)
+👉 **立即前往下单**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china)
 
 ### 适用场景与选型建议
 
