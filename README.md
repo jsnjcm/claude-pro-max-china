@@ -22,6 +22,7 @@
 - [Claude Pro 与 Claude Max 5x 20x 多少钱？在售套餐价格表](#claude-pro-与-claude-max-5x-20x-多少钱在售套餐价格表)
 - [Claude Pro 和 Claude Max 5x 20x 怎么选不踩坑？](#claude-pro-和-claude-max-5x-20x-怎么选不踩坑)
 - [开通不成功怎么退款？下单保障与防踩坑提示](#开通不成功怎么退款下单保障与防踩坑提示)
+- [常见问题与报错排查（FAQ）](#常见问题与报错排查faq)
 - [哪些开发者适合 Claude Max 5x 20x？适用场景与选型建议](#哪些开发者适合-claude-max-5x-20x适用场景与选型建议)
 - [相关推荐](#相关推荐)
 
@@ -53,6 +54,16 @@
 # 启动 Claude Code 或登录 Claude Max 账号前，确认全局代理出口节点一致
 curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 ```
+
+## 常见问题与报错排查（FAQ）
+
+### 提示 "Your payment method was declined" 或虚拟卡秒封怎么办？
+
+Anthropic 支付网关会拦截国内银行卡与高风险虚拟卡段，导致 `"Your payment method was declined"` 或扣款即封号。改用 **Claude Pro 官方直充月卡（¥155.00）** 或 **Claude MAX 5x/20x iOS 官方渠道 CDK 自动充值（¥820.00）** 可绕开自绑卡风控，开通不成功 100% 全额退款。
+
+### 运行 Claude Code 出现地区限制或配额冷却太快怎么处理？
+
+使用 Claude Code CLI 遇到地区拦截时，先在终端执行 `curl -s https://www.cloudflare.com/cdn-cgi/trace` 确认出口 IP 固定在美区或欧区并开启全局代理；若 Claude Pro 基础额度频繁触发 5 小时冷却限制，建议升级至 **Claude MAX 5x/20x（¥820.00）** 获取数倍工程配额。
 
 ## 哪些开发者适合 Claude Max 5x 20x？适用场景与选型建议
 
