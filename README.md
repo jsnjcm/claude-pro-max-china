@@ -2,6 +2,8 @@
 
 **本仓库汇总国内开通 Claude Pro 官方直充月卡（¥155.00）与 Claude Max 5x / 20x iOS 渠道 CDK 官方订阅（¥820.00）的实时报价与选型方案**，面向使用 Claude Opus / Sonnet 及 Claude Code 进行编程开发的用户，明确交付方式、防风控要点与不成功退款保障。
 
+> **最后更新（Last Updated）**：2026-12-06 ｜ **价格与规则核验**：2026-12-06
+
 在国内想开通 **Claude Pro** 或 **Claude Max 5x / 20x**（使用 Claude Opus / Sonnet 满血写代码），最大的痛点就是：官网绑卡直接拒付、虚拟卡秒封号、手机号验证过不去。
 
 本攻略汇总了国内最稳的 **Claude 官方直充月卡** 与 **iOS 渠道 Claude Max 5x/20x CDK 自动充值** 方案，**开通不成功退款**，让你省心用上最强编程 AI。
@@ -9,6 +11,8 @@
 > 🛒 **快速直达**：👉 **[点击进入 mChen AI军火库（mchenhub.me）查看 Claude 实时库存与下单](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china)**
 
 ## 一、Claude 全系在售套餐价格表
+
+以下参考价格、交付方式与售后规则核验于 **2026-12-06**（实时库存与最新报价以官网下单页为准）：
 
 | 商品名称 | 参考价 | 交付方式 | 核心亮点与保障 | 购买入口 |
 | --- | --- | --- | --- | --- |

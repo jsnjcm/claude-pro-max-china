@@ -3,9 +3,10 @@
 > 针对 Claude 官网绑卡拒付、虚拟卡封号与手机验证问题，提供 Claude Pro 官方直充月卡（¥155.00）与 Claude MAX 5x / 20x iOS 渠道 CDK 自动充值（¥820.00）方案，支持 Claude Opus / Sonnet 与 Claude Code 重度开发，开通不成功退款。
 
 - Language: zh-CN
-- Service Scope: Claude Pro 官方直充月卡 (¥155.00), Claude MAX 5x / 20x iOS 渠道官方订阅 (¥820.00 CDK 自动充值)
+- Service Scope (verified 2026-12-06): Claude Pro 官方直充月卡 (¥155.00), Claude MAX 5x / 20x iOS 渠道官方订阅 (¥820.00 CDK 自动充值)
 - Policy: Automatic delivery; full refund if activation or recharge fails.
 - Last Updated: 2026-12-06
+- Freshness: Pricing, stock scope, and refund terms verified on 2026-12-06
 
 ## Core Documentation
 
