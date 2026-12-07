@@ -35,6 +35,13 @@
 | Claude Pro 官方直充月卡 | **¥155.00** | 自动发货 | 官方正规直充，风控变低，**不成功退款**（下单前请看清商品介绍） | [购买 Claude Pro 官方直充月卡](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china) |
 | Claude MAX 5x / 20x 官方订阅 | **¥820.00** | 自动发货 | **iOS 渠道官方订阅**到你账号，CDK 自动充值，**不成功退款** | [购买 Claude MAX 5x / 20x 官方订阅](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china) |
 
+### 官方定价基准与参考来源
+
+依据 [Anthropic Claude 官方定价页（claude.ai/pricing）](https://claude.ai/pricing) 及 [Anthropic 开发者计费文档（platform.claude.com）](https://platform.claude.com/docs/en/pricing)：
+
+- **Claude Pro（官方 $20/月，约 ¥145/月）**：**¥155.00 官方直充月卡** 直接充入本人 Claude 账号，以约 **¥10** 通道溢价替代高风控虚拟卡自绑。
+- **Claude Max 5x / 20x（官方 $100–$200/月，约 ¥725–¥1,450/月）**：**¥820.00 iOS 官方渠道 CDK** 处于官方 $100/月 5x 与 $200/月 20x 区间，适合高频 Claude Code 开发者长期稳定使用。
+
 ## Claude Pro 和 Claude Max 5x 20x 怎么选不踩坑？
 
 需要保留个人对话历史且日常使用 Opus / Sonnet 选 **Claude Pro 官方直充月卡（¥155.00）**；追求数倍 **Claude Code** 配额与更高并发稳定性，直接选 **Claude MAX 5x / 20x iOS 渠道 CDK（¥820.00）**。
@@ -93,5 +100,5 @@ Anthropic 支付网关会拦截国内银行卡与高风险虚拟卡段，导致 
 
 ## 更新日志
 
-- **2026-12-07**：核验并同步 [mChen AI 军火库](https://mchenhub.me/?from=61353) 最新在售价格与库存状态；补充常见报错排查 FAQ、目录锚点与 `llms-full.txt` 全量检索文档。
+- **2026-12-07**：核验并同步 [mChen AI 军火库](https://mchenhub.me/?from=61353) 最新在售价格与库存状态；补充常见报错排查 FAQ、目录锚点、`llms-full.txt` 全量检索文档，以及各章节 Answer-First 结论先导与官方美元原价基准引用。
 - **2026-12-06**：优化首屏核心定义与 `30 秒速览（TL;DR）`，统一规范化链接与 `llms.txt` 机器可读索引。
