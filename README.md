@@ -39,6 +39,15 @@
 
 - **日常对话与中度写代码**：选 **Claude Pro 官方直充（¥155/月）**，直接充到自己账号，保留全部对话记录。
 - **重度开发者 / Claude Code 用户**：直接上 **Claude MAX 5x / 20x（¥820）**，走 iOS 官方渠道订阅，CDK 自动充值，额度翻倍且稳定性极高。
+
+```mermaid
+flowchart LR
+    Need["确认开发配额需求"] -->|常规写作与中度编程| Pro["Claude Pro 官方直充 ¥155.00"]
+    Need -->|高频 Claude Code 避免 5 小时冷却| Max["Claude MAX 5x 或 20x iOS CDK ¥820.00"]
+    Pro --> Activate["自动发货提取并充入本人 Claude 账号"]
+    Max --> Activate
+    Activate --> Guard["锁定美欧静态全局代理 开通失败全额退"]
+```
 ---
 
 ## 开通不成功怎么退款？下单保障与防踩坑提示
