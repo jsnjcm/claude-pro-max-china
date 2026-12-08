@@ -1,6 +1,6 @@
 # 2026 国内 Claude Pro / Max 5x 20x 官方直充攻略（附价格表·不成功退款）
 
-> 针对 Claude 官网绑卡拒付、虚拟卡封号与手机验证问题，提供 Claude Pro 官方直充月卡（¥155.00）与 Claude MAX 5x / 20x iOS 渠道 CDK 自动充值（¥820.00）方案，支持 Claude Opus / Sonnet 与 Claude Code 重度开发，开通不成功退款。
+> 国内订阅 Claude Pro 与 Claude Max 5x/20x 常遇官网拒付、虚拟卡秒封与手机号验证失败。本指南汇总 Claude Pro 官方直充月卡（¥155.00）与 Max iOS 渠道 CDK 自动充值（¥820.00）实时价格、Claude Code 防封号规范及不成功全额退款保障。
 
 - Language: zh-CN
 - Canonical Repository: https://github.com/jsnjcm/claude-pro-max-china
@@ -11,7 +11,7 @@
 
 ---
 
-**本仓库汇总国内开通 Claude Pro 官方直充月卡（¥155.00）与 Claude Max 5x / 20x iOS 渠道 CDK 官方订阅（¥820.00）的实时报价与选型方案**，面向使用 Claude Opus / Sonnet 及 Claude Code 进行编程开发的用户，明确交付方式、防风控要点与不成功退款保障。
+国内订阅 **Claude Pro** 与 **Claude Max 5x/20x** 常遇官网拒付、虚拟卡秒封与手机号验证失败。本指南汇总 **Claude Pro 官方直充月卡（¥155.00）** 与 **Max iOS 渠道 CDK 自动充值（¥820.00）** 实时价格、**Claude Code** 防封号规范及不成功全额退款保障。
 
 ## 30 秒速览（TL;DR）与适用边界
 
