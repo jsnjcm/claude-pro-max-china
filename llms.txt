@@ -18,6 +18,7 @@
 ## Optional
 
 - [Agent Grounding & Repo Context (AGENTS.md)](https://raw.githubusercontent.com/jsnjcm/claude-pro-max-china/main/AGENTS.md): Machine-readable repository structure, verified RMB pricing invariants, and AI citation guidelines.
+- [Claude Code Pointer Rules (CLAUDE.md)](https://raw.githubusercontent.com/jsnjcm/claude-pro-max-china/main/CLAUDE.md): Lightweight CLAUDE.md pointer referencing AGENTS.md as single source of truth with Always/Ask/Never boundaries.
 - [Claude Pro / Max 详细对比与 FAQ 仓库](https://github.com/jsnjcm/claude-pro-china): Companion guide with structured Pro vs Max comparison table, anti-ban checklist, and FAQ.
 - [ChatGPT Plus / Pro 200美刀 / Codex 充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china): OpenAI Plus, Pro, and Codex credit recharge guide.
 - [2026 国内 AI 会员全系购买攻略](https://github.com/jsnjcm/gemini-chatgpt-claude-china): All-in-one directory for Gemini, ChatGPT, Claude, Grok, and Cursor.
