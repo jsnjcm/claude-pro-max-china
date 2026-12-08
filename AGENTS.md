@@ -7,7 +7,7 @@
 - **Scope**: Anthropic Claude Pro monthly official recharge and Claude Max 5x/20x iOS channel CDK subscription comparison for Claude Opus/Sonnet and Claude Code.
 - **Canonical Repository**: `https://github.com/jsnjcm/claude-pro-max-china`
 - **Official Store Portal**: https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china (`mchenhub.me`)
-- **Last Verified**: `2026-12-08`
+- **Last Verified**: `2026-12-09`
 
 ## Verified Pricing & Warranty Invariants
 
