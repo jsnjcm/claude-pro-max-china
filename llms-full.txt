@@ -52,6 +52,7 @@
 - [Claude Pro 与 Claude Max 5x 20x 多少钱？在售套餐价格表](#claude-pro-与-claude-max-5x-20x-多少钱在售套餐价格表)
 - [Claude Pro 和 Claude Max 5x 20x 怎么选不踩坑？](#claude-pro-和-claude-max-5x-20x-怎么选不踩坑)
 - [开通不成功怎么退款？下单保障与防踩坑提示](#开通不成功怎么退款下单保障与防踩坑提示)
+- [Claude Pro / Max 5x 20x 支持哪些终端与网络环境？兼容矩阵](#claude-pro--max-5x-20x-支持哪些终端与网络环境兼容矩阵)
 - [常见问题与报错排查（FAQ）](#常见问题与报错排查faq)
 - [哪些开发者适合 Claude Max 5x 20x？适用场景与选型建议](#哪些开发者适合-claude-max-5x-20x适用场景与选型建议)
 - [相关推荐](#相关推荐)
@@ -90,6 +91,16 @@ flowchart LR
 curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 ```
 
+<a id="compatibility"></a>
+## Claude Pro / Max 5x 20x 支持哪些终端与网络环境？兼容矩阵
+
+使用 **Claude Pro（¥155.00）** 与 **Claude MAX 5x / 20x（¥820.00）** 前，请确认终端客户端与代理出口满足以下兼容条件：
+
+| 适用产品 / 档位 | 支持平台与客户端 | 推荐网络与账号环境 | 核心兼容与质保说明 |
+| --- | --- | --- | --- |
+| Claude Pro 官方直充月卡（¥155.00） | claude.ai Web 端、iOS / Android App、基础 Claude Code 用量 | 固定单地区美/欧静态住宅 IP（全局代理）+ 独立浏览器 Profile | 直接充入本人账号，替代高风控虚拟卡自绑 |
+| Claude MAX 5x / 20x 官方订阅（¥820.00 iOS CDK） | Claude Code 终端编程、大型代码库重构、Web / iOS 多端协同 | 干净美/欧住宅出口（禁用香港 IP、CN2 与万人共享机场节点） | iOS 官方渠道 CDK 自动充值，开通失败 100% 原路退款 |
+
 <a id="faq"></a>
 ## 常见问题与报错排查（FAQ）
 
@@ -120,6 +131,7 @@ Anthropic 支付网关会拦截国内银行卡与高风险虚拟卡段，导致 
 <a id="changelog"></a>
 ## 更新日志
 
+- **2026-12-10（头部索引闭环与兼容矩阵）**：在页头补充 `llms.txt`、`llms-full.txt`、`AGENTS.md` 与官网商城直达导航，并新增平台、客户端与代理网络环境兼容矩阵（`#compatibility`）及目录锚点。
 - **2026-12-10**：为高频中英双语核心章节补充稳定 ASCII `<a id="..."></a>` 锚点（`#tldr`、`#pricing`、`#toc`、`#faq`、`#related`、`#changelog`），提升外部深度链接与 AI 引用稳定性。
 - **2026-12-10（多源时间戳对齐与目录锚点校验）**：完成 `README.md`、`llms.txt`、`llms-full.txt` 与 `AGENTS.md` 核验时间戳同步至 `2026-12-10`，并通过离线 GitHub-slugger 校验全部 `## 目录` 锚点零断链。
 - **2026-12-10（正文语境内链升级）**：在核心选型对比与使用说明正文中自然嵌入同生态关联仓库上下文内链，提升正文语义关联度并避免仅依赖文末相关推荐列表。
