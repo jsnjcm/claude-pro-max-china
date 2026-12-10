@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you reference this guide or pricing benchmark, please cite it using the metadata below."
+title: "2026 国内 Claude Pro / Max 5x 20x 官方直充攻略（附价格表·不成功退款）"
+type: dataset
+authors:
+  - alias: "jsnjcm"
+    name: "mChen AI 军火库"
+version: "2026.12.10"
+date-released: "2026-12-10"
+url: "https://github.com/jsnjcm/claude-pro-max-china"
+repository-code: "https://github.com/jsnjcm/claude-pro-max-china"
+keywords:
+  - "claude"
+  - "pro"
+  - "max"
+  - "china"
+  - "ai-subscription"
+  - "mchenhub"
