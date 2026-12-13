@@ -15,7 +15,7 @@
 
 在国内想开通 **Claude Pro** 或 **Claude Max 5x / 20x**（使用 Claude Opus / Sonnet 满血写代码），最大的痛点就是：官网绑卡直接拒付、虚拟卡秒封号、手机号验证过不去。
 
-本攻略汇总了国内最稳的 **Claude 官方直充月卡** 与 **iOS 渠道 Claude Max 5x/20x CDK 自动充值** 方案，**开通不成功退款**，让你省心用上最强编程 AI。
+本攻略汇总 **Claude 官方直充月卡（¥155.00）** 与 **iOS 渠道 Claude Max 5x/20x CDK 自动充值（¥820.00）** 实测方案，**开通不成功全额退款**，满足日常对话与高频 **Claude Code** 长上下文编码需求。
 
 > 🛒 **快速直达**：👉 **[点击进入 mChen AI军火库（mchenhub.me）查看 Claude 实时库存与下单](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china)**
 
