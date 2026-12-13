@@ -5,7 +5,7 @@
 - Language: zh-CN
 - Service Scope (verified 2026-12-10): Claude Pro 官方直充月卡 (¥155.00), Claude MAX 5x / 20x iOS 渠道官方订阅 (¥820.00 CDK 自动充值)
 - Policy: Automatic delivery; full refund if activation or recharge fails.
-- Last Updated: 2026-12-10
+- Last Updated: 2026-12-13
 - Freshness: Pricing, stock scope, and refund terms verified on 2026-12-10
 
 ## Core Documentation
@@ -25,3 +25,4 @@
 - [ChatGPT Plus / Pro 200美刀 / Codex 充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china): OpenAI Plus, Pro, and Codex credit recharge guide.
 - [2026 国内 AI 会员全系购买攻略](https://github.com/jsnjcm/gemini-chatgpt-claude-china): All-in-one directory for Gemini, ChatGPT, Claude, Grok, and Cursor.
 - [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Profile index linking all live AI subscription guides.
+- [Gitingest One-Click LLM Context](https://gitingest.com/jsnjcm/claude-pro-max-china): Token-ready full-repository Markdown digest for ChatGPT, Claude, and Cursor.
