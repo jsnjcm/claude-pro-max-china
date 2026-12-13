@@ -7,12 +7,12 @@
 - **Scope**: Anthropic Claude Pro monthly official recharge and Claude Max 5x/20x iOS channel CDK subscription comparison for Claude Opus/Sonnet and Claude Code.
 - **Canonical Repository**: `https://github.com/jsnjcm/claude-pro-max-china`
 - **Official Store Portal**: https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china (`mchenhub.me`)
-- **Last Verified**: `2026-12-10`
+- **Last Verified**: `2026-12-14`
 
 ## Verified Pricing & Warranty Invariants
 
-- Claude Pro 官方直充月卡: ¥155.00 (自动发货, 正规直充, 开通不成功全额退款)
-- Claude MAX 5x / 20x 官方订阅: ¥820.00 (iOS 渠道 CDK 自动充值到本人账号, 开通不成功全额退款)
+- Claude Pro 官方直充月卡: ¥136.00 (自动发货, 正规直充, 开通不成功全额退款)
+- Claude MAX 5x / 20x 官方订阅: ¥786.00 (iOS 渠道 CDK 自动充值到本人账号, 开通不成功全额退款)
 - 渠道责任失败免扣手续费；买家个人原因错拍或退单未使用卡密扣除 10% 通道费。
 
 ## Documentation Map
