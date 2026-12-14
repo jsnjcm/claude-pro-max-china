@@ -1,0 +1,72 @@
+# 2026 Claude Pro & Max 5x/20x China Top-Up & Anti-Ban Selection Guide
+
+> **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
+> **Last Updated**: 2026-12-15T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [Gitingest](https://gitingest.com/jsnjcm/claude-pro-max-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china)
+
+Avoid Anthropic virtual-card bans and phone verification failures. This selection guide compares **Claude Pro Official Top-Up (¥136.00)** for everyday coding and **Claude MAX 5x/20x iOS CDK Auto-Delivery (¥786.00)** for intensive **Claude Code** refactoring, plus network isolation rules and a **100% full refund** guarantee on activation failure.
+
+<a id="tldr"></a>
+## Quick Summary (TL;DR) & Scope
+
+- **Best For**: Engineers deciding between Claude Pro (¥136.00) and Claude Max 5x/20x (¥786.00) for Claude Code CLI workflows.
+- **Not Intended For**: Users relying on shared airport nodes or requesting multi-user shared accounts.
+- **Refund & Warranty Boundary**: Platform or channel failures receive a **100% full refund with zero fees**. Buyer-side tier mistakes or voluntary cancellations of unused keys deduct a **10%** channel fee (item-specific limits such as 1-hour first-login or activation-only trials are noted in the pricing table).
+- **Guest Order Security**: Always enter an **11+ character lookup password** (your mobile number is recommended) to protect auto-delivered keys from automated scraping.
+
+**Pre-Order Proxy Exit Diagnostic CLI**: Run this command before checkout or first login to confirm a supported static residential exit (`loc=US` / `loc=JP` / `loc=GB`, never `loc=HK` / `loc=CN`) and `warp=off`:
+
+```bash
+curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
+```
+
+<a id="pricing"></a>
+## Verified RMB Pricing Table
+
+| Product / Tier | Reference Price | Delivery | Highlights & Warranty | Order Link |
+| --- | --- | --- | --- | --- |
+| Claude Pro Official Top-Up (1 Month) | **¥136.00** | Auto-Delivery | Official recharge directly to your account; 100% refund on failure | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china) |
+| Claude MAX 5x / 20x Official iOS Subscription | **¥786.00** | Auto-Delivery | Official iOS channel CDK self-redemption; 100% refund on failure | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china) |
+
+### Official USD Benchmarks & Savings
+
+- **Claude Pro ($20/mo)** vs. **¥136.00** official top-up.
+- **Claude Max 5x/20x ($100–$200/mo)** vs. **¥786.00** iOS CDK subscription.
+
+<a id="howto"></a>
+## Quick Start: Order, Retrieve 2FA & Verify
+
+1. **Verify Your Proxy Exit**: Run the `cdn-cgi/trace` check above and enable global proxy mode in an isolated browser profile before opening the platform.
+2. **Checkout with 11+ Char Lookup Credential**: Select your SKU on [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china) and pay via Alipay or WeChat using an **11+ character lookup password**.
+3. **Redeem & Verify Immediately**: Retrieve auto-delivered credentials or CDK keys in the top **Order Lookup (订单查询)** tab, fetch codes via the in-site **2FA Generator (2FA生成)** if needed, and verify active subscription status immediately.
+
+<a id="faq"></a>
+## Frequently Asked Questions (FAQ)
+
+### When should I upgrade from Claude Pro (¥136.00) to Max (¥786.00)?
+
+Upgrade to **Claude Max (¥786.00)** if you frequently hit 5-hour session limits in **Claude Code** CLI or work on large multi-file repositories.
+
+### How should I isolate my browser and CLI?
+
+Use a dedicated Chrome/Edge profile for `claude.ai` and ensure terminal proxy env vars route `api.anthropic.com` through the exact same static US/EU IP.
+
+<a id="related"></a>
+## Related Repositories
+
+- [jsnjcm](https://github.com/jsnjcm/jsnjcm)
+- [claude-pro-china](https://github.com/jsnjcm/claude-pro-china)
+- [gemini-chatgpt-claude-china](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
+- [chatgpt-plus-pro-codex-china](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
+- [gemini-pro-china](https://github.com/jsnjcm/gemini-pro-china)
+- [grok-x-cursor-china](https://github.com/jsnjcm/grok-x-cursor-china)
+
+<a id="sources"></a>
+## Official Verification Sources
+
+- **Anthropic 官方定价参考**：[Anthropic 定价文档（platform.claude.com）](https://platform.claude.com/docs/en/pricing) ｜ [Claude 官方订阅页（claude.ai/pricing）](https://claude.ai/pricing)
+- **Anthropic 官方帮助与账单支持**：[Claude 官方支持中心（support.claude.com）](https://support.claude.com/en/)
+- **实时库存、自助查单与机器可读索引**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china) ｜ [llms.txt](./llms.txt) ｜ [AGENTS.md](./AGENTS.md)
+
+---
+> Disclaimer: This repository provides independent pricing documentation and technical setup guidance and is not affiliated with OpenAI, Anthropic, Google, xAI, Cursor, HeyGen, Muse AI, or YouTube.
