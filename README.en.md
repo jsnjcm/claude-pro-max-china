@@ -1,10 +1,10 @@
 # 2026 Claude Pro & Max 5x/20x China Top-Up & Anti-Ban Selection Guide
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-16T02:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
-> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/claude-pro-max-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china)
+> **Last Updated**: 2026-12-16T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/claude-pro-max-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china)
 
-Avoid Anthropic virtual-card bans and phone verification failures. This selection guide compares **Claude Pro Official Top-Up (¥136.00)** for everyday coding and **Claude MAX 5x/20x iOS CDK Auto-Delivery (¥786.00)** for intensive **Claude Code** refactoring, plus network isolation rules and a **100% full refund** guarantee on activation failure.
+Anthropic billing declines, virtual-card bans, and phone verification checks make self-service **Claude Pro** and **Claude Max 5x/20x** subscriptions difficult in China. This selection guide compares **Claude Pro Official Top-Up (¥136.00)** for daily Opus/Sonnet coding against **Claude MAX 5x/20x iOS Official CDK (¥786.00)** for heavy **Claude Code** workflows via Alipay or WeChat Pay. It includes concrete 5-hour cooldown trade-offs, a `cdn-cgi/trace` US/EU static residential IP verification command, and strict browser-profile isolation rules. Store or channel activation failures are backed by a **100% full refund**, while buyer-error unused key cancellations incur a **10%** processing fee.
 
 <a id="tldr"></a>
 ## Quick Summary (TL;DR) & Scope
