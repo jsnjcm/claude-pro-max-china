@@ -1,7 +1,7 @@
 # 2026 Claude Pro & Max 5x/20x China Top-Up & Anti-Ban Selection Guide
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-15T14:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-15T19:55:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/claude-pro-max-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china)
 
 Avoid Anthropic virtual-card bans and phone verification failures. This selection guide compares **Claude Pro Official Top-Up (¥136.00)** for everyday coding and **Claude MAX 5x/20x iOS CDK Auto-Delivery (¥786.00)** for intensive **Claude Code** refactoring, plus network isolation rules and a **100% full refund** guarantee on activation failure.
@@ -32,6 +32,29 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 - **Claude Pro ($20/mo)** vs. **¥136.00** official top-up.
 - **Claude Max 5x/20x ($100–$200/mo)** vs. **¥786.00** iOS CDK subscription.
+
+<a id="comparison"></a>
+## Claude Pro (¥136) vs Claude Max 5x/20x (¥786) Selection Guide
+
+**Claude Pro Official Top-Up (¥136.00/mo)** fits everyday writing and moderate coding while preserving your personal conversation history. Heavy **Claude Code** developers hitting 5-hour Pro limits should pick **Claude MAX 5x/20x iOS Official Subscription (¥786.00)** for multi-fold throughput via official iOS CDK self-redemption.
+
+| Comparison Dimension | Claude Pro Official Top-Up | Claude MAX 5x/20x Official iOS | Self-Binding Foreign Card |
+| --- | --- | --- | --- |
+| **Reference Price** | **¥136.00 / mo** | **¥786.00** | ~$145–$1,450 + card spread |
+| **Fulfillment Channel** | Official top-up to your account | Official iOS channel CDK auto-delivery | Manual card checkout |
+| **Claude Code Throughput** | Entry Claude Code allocation | Multi-fold quota; avoids frequent 5h locks | Tier-dependent |
+| **Account Ban Risk** | Low (no virtual-card BIN trigger) | Low (official iOS billing flow) | High instant-ban rate from China |
+| **Refund Guarantee** | 100% refund if activation fails | 100% refund if activation fails | Non-guaranteed dispute process |
+
+<a id="compatibility"></a>
+## Claude Pro & Max Terminal Compatibility Matrix
+
+Verify your static US or European residential IP via `cdn-cgi/trace` before launching **Claude Code** in your terminal or signing into `claude.ai`, and never switch proxy regions mid-session.
+
+| Product / Tier | Supported Clients & Surfaces | Required Network & Browser Isolation | Operational & Refund Notes |
+| --- | --- | --- | --- |
+| **Claude Pro Official Top-Up (¥136.00)** | `claude.ai` Web, iOS/Android App, light Claude Code CLI | Fixed single-region US/EU static residential IP (Global) + isolated Chrome profile | Preserves personal chat history; replaces risky virtual-card binding |
+| **Claude MAX 5x/20x iOS CDK (¥786.00)** | Heavy Claude Code CLI, multi-file codebase editing, Web & iOS sync | Clean US/EU residential exit (strictly no HK, CN2, or shared airport nodes) | Auto-delivered official iOS CDK; 100% refund on activation failure |
 
 <a id="howto"></a>
 ## Quick Start: Order, Retrieve 2FA & Verify
