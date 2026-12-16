@@ -1,7 +1,7 @@
 # 2026 Claude Pro & Max 5x/20x China Top-Up & Anti-Ban Selection Guide
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-17T02:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-17T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/claude-pro-max-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/claude-pro-max-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/claude-pro-max-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china)
 
 Anthropic billing declines, virtual-card bans, and phone verification checks make self-service **Claude Pro** and **Claude Max 5x/20x** subscriptions difficult in China. This selection guide compares **Claude Pro Official Top-Up (¥136.00)** for daily Opus/Sonnet coding against **Claude MAX 5x/20x iOS Official CDK (¥786.00)** for heavy **Claude Code** workflows via Alipay or WeChat Pay. It includes concrete 5-hour cooldown trade-offs, a `cdn-cgi/trace` US/EU static residential IP verification command, and strict browser-profile isolation rules. Store or channel activation failures are backed by a **100% full refund**, while buyer-error unused key cancellations incur a **10%** processing fee.
@@ -37,7 +37,7 @@ Both official-channel Claude subscriptions on mchenhub.me are verified as of 202
 <a id="official-benchmarks"></a>
 ### Official USD Benchmarks & Savings
 
-Evaluated on 2026-12-17 against Anthropic's $20/mo (~¥145) Pro and $100–$200/mo (~¥725–¥1,450) Max tiers, ¥136.00 Pro Top-Up and ¥786.00 iOS CDK eliminate FX card spreads and domestic virtual-card ban waves while keeping your personal Claude Code account history intact via Alipay/WeChat checkout.
+Evaluated on 2026-12-17 against [Anthropic Claude Pricing](https://platform.claude.com/docs/en/pricing) ($20/mo ~¥145 Pro and $100–$200/mo ~¥725–¥1,450 Max tiers), ¥136.00 Pro Top-Up and ¥786.00 iOS CDK eliminate FX card spreads and domestic virtual-card ban waves while keeping your personal Claude Code account history intact via Alipay/WeChat checkout.
 
 - **Claude Pro ($20/mo)** vs. **¥136.00** official top-up.
 - **Claude Max 5x/20x ($100–$200/mo)** vs. **¥786.00** iOS CDK subscription.
