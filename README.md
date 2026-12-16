@@ -2,8 +2,8 @@
 
 国内订阅 **Claude Pro** 与 **Claude Max 5x/20x** 常遇 Anthropic 官网拒付、虚拟卡秒封与海外手机验证门槛。本选型攻略汇总 **Claude Pro 官方直充月卡（¥136.00）** 与 **Claude MAX 5x/20x iOS 渠道 CDK 自动充值（¥786.00）** 的实时人民币售价、微信/支付宝下单流程及配额对比。针对日常编码与高频 **Claude Code** 重构场景，文中提供 5 小时冷却阈值选型表、全局住宅代理 `cdn-cgi/trace` 自检命令行与防封号隔离规范。因官方充值通道失败未成功开通 **100% 免手续费全额退款**，买家自身原因错拍或退未使用卡密扣除 **10%** 通道费。
 
-> **最后更新（Last Updated）**：2026-12-16（`2026-12-16T08:00:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
-> **AI 索引与官网直达（Agent & Portal）**：[English](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest 上下文](https://gitingest.com/jsnjcm/claude-pro-max-china) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china)
+> **最后更新（Last Updated）**：2026-12-16（`2026-12-16T19:50:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
+> **AI 索引与官网直达（Agent & Portal）**：[English](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest 上下文](https://gitingest.com/jsnjcm/claude-pro-max-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/claude-pro-max-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/claude-pro-max-china) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china)
 > **语言 / Language**：**简体中文（主文档）** ｜ [English Guide (README.en.md)](./README.en.md)
 
 <a id="tldr"></a>

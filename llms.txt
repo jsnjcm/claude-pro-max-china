@@ -5,8 +5,8 @@
 - Languages: zh-CN (README.md), en (README.en.md)
 - Service Scope (verified 2026-12-16): Claude Pro 官方直充月卡 (¥136.00), Claude MAX 5x / 20x iOS 渠道官方订阅 (¥786.00 CDK 自动充值)
 - Policy: Automatic delivery; full refund if activation or recharge fails.
-- Last Updated: 2026-12-16T08:00:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-16T00:00:00Z
+- Last Updated: 2026-12-16T19:50:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-16T11:50:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 
 ## Core Documentation
@@ -27,3 +27,4 @@
 - [2026 国内 AI 会员全系购买攻略](https://github.com/jsnjcm/gemini-chatgpt-claude-china): Read when comparing prices across Gemini, ChatGPT, Claude, Grok, Cursor, and video/design tools.
 - [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Read when navigating the master profile directory across all live mChen AI subscription guides.
 - [Gitingest One-Click LLM Context](https://gitingest.com/jsnjcm/claude-pro-max-china): Use when downloading a single token-ready Markdown bundle of this repository for chat context.
+- [GitMCP Live MCP Endpoint](https://gitmcp.io/jsnjcm/claude-pro-max-china): Use when connecting Cursor, Claude Code, or Windsurf directly to this repository's live docs via MCP.
