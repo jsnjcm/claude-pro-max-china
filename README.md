@@ -38,6 +38,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 | Claude Pro 官方直充月卡 | **¥136.00** | 自动发货 | 官方正规直充，风控变低，**不成功退款**（下单前请看清商品介绍） | [购买 Claude Pro 官方直充月卡](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china) |
 | Claude MAX 5x / 20x 官方订阅 | **¥786.00** | 自动发货 | **iOS 渠道官方订阅**到你账号，CDK 自动充值，**不成功退款** | [购买 Claude MAX 5x / 20x 官方订阅](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china) |
 
+<a id="official-benchmarks"></a>
 ### 官方定价基准与参考来源
 
 依据 [Anthropic Claude 官方定价页（claude.ai/pricing）](https://claude.ai/pricing) 及 [Anthropic 开发者计费文档（platform.claude.com）](https://platform.claude.com/docs/en/pricing)：
@@ -87,6 +88,7 @@ flowchart LR
 - **防撞库安全口令**：建议先注册站内账号再购入 ¥786.00 高面额 CDK；若使用游客下单，查询凭证务必填写 **11 位以上手机号**。
 - **Claude Code 防封环境要点**：运行 Claude Code CLI 与 Opus/Sonnet 网页版时，必须保持美区/欧区独享静态 IP 与全局代理，切勿混登多号或用规则分流泄露本地 IP。
 
+<a id="howto-steps"></a>
 ### Claude Pro / Max 5x 20x 下单提卡与激活步骤
 
 开通 Claude Pro（¥136.00）或 Claude MAX 5x/20x（¥786.00）遵循「核验美/欧住宅代理 → 填写 11 位以上手机号下单 → 站内订单查询提卡并登录 claude.ai 核验额度」三步流程。
@@ -119,10 +121,12 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 > **核心定义与排查结论**：国内订阅 Claude Pro（¥136.00）或 Claude Max 5x/20x iOS CDK（¥786.00）若遇 `payment method declined` 或 Claude Code 冷却受限，核心在于避开高风险虚拟卡并保持单一美/欧静态 IP 全局代理。渠道原因开通失败 100% 原路全额退款。
 
+<a id="faq-payment-declined"></a>
 ### 提示 "Your payment method was declined" 或虚拟卡秒封怎么办？
 
 Anthropic 支付网关会拦截国内银行卡与高风险虚拟卡段，导致 `"Your payment method was declined"` 或扣款即封号。改用 **Claude Pro 官方直充月卡（¥136.00）** 或 **Claude MAX 5x/20x iOS 官方渠道 CDK 自动充值（¥786.00）** 可绕开自绑卡风控，开通不成功 100% 全额退款。
 
+<a id="faq-claude-code-limits"></a>
 ### 运行 Claude Code 出现地区限制或配额冷却太快怎么处理？
 
 使用 Claude Code CLI 遇到地区拦截时，先在终端执行 `curl -s https://www.cloudflare.com/cdn-cgi/trace` 确认出口 IP 固定在美区或欧区并开启全局代理；若 Claude Pro 基础额度频繁触发 5 小时冷却限制，建议升级至 **Claude MAX 5x/20x（¥786.00）** 获取数倍工程配额。

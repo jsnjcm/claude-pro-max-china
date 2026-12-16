@@ -32,6 +32,7 @@ Both official-channel Claude subscriptions on mchenhub.me are verified as of 202
 | Claude Pro Official Top-Up (1 Month) | **¥136.00** | Auto-Delivery | Official recharge directly to your account; 100% refund on failure | [Order Claude Pro Official Top-Up](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china) |
 | Claude MAX 5x / 20x Official iOS Subscription | **¥786.00** | Auto-Delivery | Official iOS channel CDK self-redemption; 100% refund on failure | [Order Claude MAX 5x / 20x Official iOS Subscription](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china) |
 
+<a id="official-benchmarks"></a>
 ### Official USD Benchmarks & Savings
 
 Evaluated on 2026-12-16 against Anthropic's $20/mo (~¥145) Pro and $100–$200/mo (~¥725–¥1,450) Max tiers, ¥136.00 Pro Top-Up and ¥786.00 iOS CDK eliminate FX card spreads and domestic virtual-card ban waves while keeping your personal Claude Code account history intact via Alipay/WeChat checkout.
@@ -76,10 +77,12 @@ Completing a Claude Pro (¥136.00) or Max (¥786.00) recharge on mchenhub.me tak
 
 Verified on 2026-12-16, these concise engineering answers cover when Claude Code CLI users should step up from ¥136.00 Pro to ¥786.00 Max 5x/20x and how to isolate Chrome/Edge profiles and terminal proxy variables on a single static US or EU residential IP.
 
+<a id="faq-pro-vs-max"></a>
 ### When should I upgrade from Claude Pro (¥136.00) to Max (¥786.00)?
 
 Verified on 2026-12-16, upgrade from Claude Pro (¥136.00/mo) to Claude MAX 5x/20x iOS CDK (¥786.00) whenever multi-file refactoring or automated Claude Code CLI loops hit 5-hour Pro cooldowns—unlocking multi-fold quota on your own personal account with 100% activation-failure refund protection.
 
+<a id="faq-browser-cli-isolation"></a>
 ### How should I isolate my browser and CLI?
 
 Run a dedicated Chrome or Edge profile exclusively for `claude.ai` and configure terminal `HTTP_PROXY`/`HTTPS_PROXY` environment variables so `api.anthropic.com` exits through the exact same static US or EU residential IP (`warp=off`) verified via `cdn-cgi/trace` on 2026-12-16, avoiding region mismatches and instant account bans.
