@@ -1,7 +1,7 @@
 # 2026 Claude Pro & Max 5x/20x China Top-Up & Anti-Ban Selection Guide
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-18T01:30:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-18T07:30:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/claude-pro-max-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/claude-pro-max-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/claude-pro-max-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china)
 
 Anthropic billing declines, virtual-card bans, and phone verification checks make self-service **Claude Pro** and **Claude Max 5x/20x** subscriptions difficult in China. This selection guide compares **Claude Pro Official Top-Up (¥136.00)** for daily Opus/Sonnet coding against **Claude MAX 5x/20x iOS Official CDK (¥786.00)** for heavy **Claude Code** workflows via Alipay or WeChat Pay.
@@ -27,7 +27,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 ```
 
 <a id="pricing"></a>
-## Verified RMB Pricing Table
+## How Much Do Claude Pro & Max 5x/20x Cost in China? Verified RMB Pricing
 
 Both official-channel Claude subscriptions on mchenhub.me are verified as of 2026-12-17 for Alipay and WeChat settlement: Claude Pro Official Top-Up is ¥136.00/mo and Claude MAX 5x/20x Official iOS CDK is ¥786.00, each backed by 100% platform-failure refunds (10% fee on buyer errors).
 
@@ -37,7 +37,7 @@ Both official-channel Claude subscriptions on mchenhub.me are verified as of 202
 | Claude MAX 5x / 20x Official iOS Subscription | **¥786.00** | Auto-Delivery | Official iOS channel CDK self-redemption; 100% refund on failure | [Order Claude MAX 5x / 20x Official iOS Subscription](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china) |
 
 <a id="official-benchmarks"></a>
-### Official USD Benchmarks & Savings
+### How Do RMB Prices Compare to Official Anthropic USD Tiers?
 
 Evaluated on 2026-12-17 against [Anthropic Claude Pricing](https://platform.claude.com/docs/en/pricing) ($20/mo ~¥145 Pro and $100–$200/mo ~¥725–¥1,450 Max tiers), ¥136.00 Pro Top-Up and ¥786.00 iOS CDK eliminate FX card spreads and domestic virtual-card ban waves while keeping your personal Claude Code account history intact via Alipay/WeChat checkout.
 
@@ -45,7 +45,7 @@ Evaluated on 2026-12-17 against [Anthropic Claude Pricing](https://platform.clau
 - **Claude Max 5x/20x ($100–$200/mo)** vs. **¥786.00** iOS CDK subscription.
 
 <a id="comparison"></a>
-## Claude Pro (¥136) vs Claude Max 5x/20x (¥786) Selection Guide
+## How to Choose Between Claude Pro (¥136) and Claude Max 5x/20x (¥786)?
 
 Verified on 2026-12-17, Claude Pro Official Top-Up (¥136.00/mo) suits everyday Opus/Sonnet coding while retaining personal chats. Developers hitting 5-hour Claude Code rate limits upgrade to Claude MAX 5x/20x iOS CDK (¥786.00) for multi-fold throughput on their own account without card binding.
 
@@ -58,7 +58,7 @@ Verified on 2026-12-17, Claude Pro Official Top-Up (¥136.00/mo) suits everyday 
 | **Refund Guarantee** | 100% refund if activation fails | 100% refund if activation fails | Non-guaranteed dispute process |
 
 <a id="compatibility"></a>
-## Claude Pro & Max Terminal Compatibility Matrix
+## Which Terminals and Proxy Exits Work with Claude Pro & Max?
 
 Verified on 2026-12-17, Anthropic validates browser and Claude Code CLI sessions against supported regions, blocking Hong Kong (`loc=HK`), CN2 lines, and shared airports. Always lock a single static US or EU residential exit (`warp=off`) before launching terminal or web sessions.
 
@@ -68,7 +68,7 @@ Verified on 2026-12-17, Anthropic validates browser and Claude Code CLI sessions
 | **Claude MAX 5x/20x iOS CDK (¥786.00)** | Heavy Claude Code CLI, multi-file codebase editing, Web & iOS sync | Clean US/EU residential exit (strictly no HK, CN2, or shared airport nodes) | Auto-delivered official iOS CDK; 100% refund on activation failure |
 
 <a id="howto"></a>
-## Quick Start: Order, Retrieve 2FA & Verify
+## How to Order Claude Pro/Max, Redeem iOS CDK & Verify Quota?
 
 Completing a Claude Pro (¥136.00) or Max (¥786.00) recharge on mchenhub.me takes three verified steps as of 2026-12-17: verify `loc=US`/`loc=GB` and `warp=off` via `cdn-cgi/trace`, check out via Alipay or WeChat with an 11+ character lookup password, and redeem immediately in Order Lookup.
 
