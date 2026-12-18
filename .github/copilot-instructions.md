@@ -1,4 +1,4 @@
-# GitHub Copilot Instructions — 2026 国内 Claude Pro / Max 5x 20x 官方直充攻略（附价格表·不成功退款）
+# GitHub Copilot Instructions — Claude Pro / Max 5x 20x 国内官方直充攻略（2026 价格表·不成功退款）
 
 > Canonical Single Source of Truth: [`./AGENTS.md`](../AGENTS.md)
 
