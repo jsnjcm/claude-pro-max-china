@@ -1,7 +1,7 @@
 # 2026 Claude Pro & Max 5x/20x China Top-Up & Anti-Ban Selection Guide
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-18T07:30:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-18T13:30:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/claude-pro-max-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/claude-pro-max-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/claude-pro-max-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china)
 
 Anthropic billing declines, virtual-card bans, and phone verification checks make self-service **Claude Pro** and **Claude Max 5x/20x** subscriptions difficult in China. This selection guide compares **Claude Pro Official Top-Up (¥136.00)** for daily Opus/Sonnet coding against **Claude MAX 5x/20x iOS Official CDK (¥786.00)** for heavy **Claude Code** workflows via Alipay or WeChat Pay.
