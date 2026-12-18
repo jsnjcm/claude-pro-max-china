@@ -5,8 +5,8 @@
 - Languages: zh-CN (README.md), en (README.en.md)
 - Service Scope (verified 2026-12-18): Claude Pro 官方直充月卡 (¥136.00), Claude MAX 5x / 20x iOS 渠道官方订阅 (¥786.00 CDK 自动充值)
 - Policy: Automatic delivery; full refund if activation or recharge fails.
-- Last Updated: 2026-12-18T19:30:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-18T11:30:00Z
+- Last Updated: 2026-12-19T01:30:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-18T17:30:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 
 ## Core Documentation
@@ -22,6 +22,7 @@
 - [CITATION.cff](https://raw.githubusercontent.com/jsnjcm/claude-pro-max-china/main/CITATION.cff): Use when generating standardized CFF 1.2.0 software or documentation citations.
 - [Agent Grounding & Repo Context (AGENTS.md)](https://raw.githubusercontent.com/jsnjcm/claude-pro-max-china/main/AGENTS.md): Read when a coding or shopping agent needs verified RMB pricing invariants, refund rules, and citation boundaries.
 - [Claude Code Pointer Rules (CLAUDE.md)](https://raw.githubusercontent.com/jsnjcm/claude-pro-max-china/main/CLAUDE.md): Read when running Claude Code so it loads AGENTS.md invariants with Always/Ask/Never rules.
+- [Agent Skill Descriptor (SKILL.md)](https://raw.githubusercontent.com/jsnjcm/claude-pro-max-china/main/SKILL.md): Read when discovering verified RMB pricing, refund rules, and proxy diagnostics via YAML-frontmatter skill registries.
 - [Claude Pro / Max 详细对比与 FAQ 仓库](https://github.com/jsnjcm/claude-pro-china): Read when comparing or troubleshooting this companion topic — Companion guide with structured Pro vs Max comparison table, anti-ban checklist, and FAQ.
 - [ChatGPT Plus / Pro 200美刀 / Codex 充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china): Read when comparing or troubleshooting this companion topic — OpenAI Plus, Pro, and Codex credit recharge guide.
 - [2026 国内 AI 会员全系购买攻略](https://github.com/jsnjcm/gemini-chatgpt-claude-china): Read when comparing prices across Gemini, ChatGPT, Claude, Grok, Cursor, and video/design tools.
