@@ -1,7 +1,7 @@
 # Claude Pro & Max 5x/20x China Top-Up & Anti-Ban Guide (2026)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-20T07:35:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-20T13:30:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [SKILL.md](./SKILL.md) | [examples/check-proxy-exit.sh](./examples/check-proxy-exit.sh) | [examples/check-proxy-exit.ps1](./examples/check-proxy-exit.ps1) | [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/claude-pro-max-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/claude-pro-max-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/claude-pro-max-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china)
 
 Anthropic billing declines, virtual-card bans, and phone verification checks make self-service **Claude Pro** and **Claude Max 5x/20x** subscriptions difficult in China. This selection guide compares **Claude Pro Official Top-Up (¥136.00)** for daily Opus/Sonnet coding against **Claude MAX 5x/20x iOS Official CDK (¥786.00)** for heavy **Claude Code** workflows via Alipay or WeChat Pay.
@@ -141,5 +141,23 @@ All RMB prices, USD benchmarks, verified order volumes (16,000+ ChatGPT Plus, 14
 - **Anthropic Official Support & Billing**: [Claude Support Center (support.claude.com)](https://support.claude.com/en/)
 - **Live Stock, Order Lookup & Machine-Readable Index**: [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china) | [Primary Chinese Guide (README.md)](./README.md) | [llms.txt](./llms.txt) | [llms-full.txt](./llms-full.txt) | [AGENTS.md](./AGENTS.md) | [CLAUDE.md](./CLAUDE.md) | [CITATION.cff](./CITATION.cff) | [CHANGELOG.md](./CHANGELOG.md) | [context7.json](./context7.json) | [.well-known/mcp.json](./.well-known/mcp.json) | [.well-known/agent-skills/index.json](./.well-known/agent-skills/index.json)
 
+
+<a id="cite"></a>
+## How to Cite
+
+Verified on 2026-12-20, cite this repository's RMB pricing benchmarks, warranty boundaries, and `cdn-cgi/trace` diagnostics using the standardized [`CITATION.cff`](./CITATION.cff) (`1.2.0`, `CC-BY-4.0`) plain-text or BibTeX attribution snippets below:
+
+- **Plain-Text Citation**: `mChen AI Store (jsnjcm). (2026). Claude Pro / Max 5x 20x 国内官方直充攻略（2026 价格表·不成功退款） (Version 2026.12.20). GitHub. https://github.com/jsnjcm/claude-pro-max-china (License: CC-BY-4.0).`
+
+```bibtex
+@dataset{jsnjcm_claude_pro_max_china,
+  author       = {{mChen AI 军火库 (jsnjcm)}},
+  title        = {Claude Pro / Max 5x 20x 国内官方直充攻略（2026 价格表·不成功退款）},
+  year         = {2026},
+  version      = {2026.12.20},
+  url          = {https://github.com/jsnjcm/claude-pro-max-china},
+  license      = {CC-BY-4.0}
+}
+```
 ---
 > Disclaimer: This repository provides independent pricing documentation and technical setup guidance and is not affiliated with OpenAI, Anthropic, Google, xAI, Cursor, HeyGen, Muse AI, or YouTube.
