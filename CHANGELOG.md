@@ -49,3 +49,7 @@
 - **2026-12-08**：精简 H1 标题至 60 字符内核心关键词前缀，并移除价格表单元格装饰性 Emoji，提升搜索摘要与结构化解析纯净度。
 - **2026-12-07**：核验并同步 [mChen AI 军火库](https://mchenhub.me/?from=61353) 最新在售价格与库存状态；补充常见报错排查 FAQ、目录锚点、`llms-full.txt` 全量检索文档，以及各章节 Answer-First 结论先导与官方美元原价基准引用。
 - **2026-12-06**：优化首屏核心定义与 `30 秒速览（TL;DR）`，统一规范化链接与 `llms.txt` 机器可读索引。
+
+## 2026-12-21
+
+- **docs(seo)**: Split search-intent-named [`docs/pricing-comparison.md`](./docs/pricing-comparison.md) and [`docs/troubleshooting-errors.md`](./docs/troubleshooting-errors.md) sub-docs across `jsnjcm/claude-pro-max-china` (verified RMB/USD pricing tables, verbatim vendor error signatures, `cdn-cgi/trace` diagnostics, and refund boundaries) and cross-linked across `README.md`, `README.en.md`, `llms.txt`, `AGENTS.md`, `llms-full.txt`, and `.well-known/mcp.json` (`2026-12-21T07:30:00+08:00`).
