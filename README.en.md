@@ -1,7 +1,7 @@
 # Claude Pro & Max 5x/20x China Top-Up & Anti-Ban Guide (2026)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-21T07:35:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-21T13:25:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [SKILL.md](./SKILL.md) | [examples/check-proxy-exit.sh](./examples/check-proxy-exit.sh) | [examples/check-proxy-exit.ps1](./examples/check-proxy-exit.ps1) | [docs/pricing-comparison.md](./docs/pricing-comparison.md) | [docs/troubleshooting-errors.md](./docs/troubleshooting-errors.md) | [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/claude-pro-max-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/claude-pro-max-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/claude-pro-max-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china)
 
 **`claude-pro-max-china`** is a verified plan-comparison guide by **mChen AI Store (mchenhub.me)** for **Anthropic Claude Pro and Claude Max 5x/20x**, comparing **Claude Pro Official Top-Up (`item/46`, ¥136.00)** for daily Opus/Sonnet coding against **Claude MAX iOS CDK (`item/127`, ¥786.00)** for heavy **Claude Code** sessions via Alipay or WeChat Pay.
@@ -103,7 +103,7 @@ Run a dedicated Chrome or Edge profile exclusively for `claude.ai` and configure
 
 Companion `jsnjcm/*` guides (full benchmarks in [`docs/pricing-comparison.md`](./docs/pricing-comparison.md) & [`docs/troubleshooting-errors.md`](./docs/troubleshooting-errors.md)):
 
-> 🔥 **Featured**: [**Muse AI Finished Account (10/300B)**](https://mchenhub.me/item/442?from=61353) — **¥12.00** · 24/7 Auto-Delivery · 7,700+ sold · 1h first-login warranty | [Guide](https://github.com/jsnjcm/muse-ai-account)
+> 🔥 **Featured**: [**Muse AI Finished Account (10/300B)**](https://mchenhub.me/item/442?from=61353) — **¥12.00** · 24/7 Auto-Delivery · 7,700+ sold · 1h first-login warranty | [Muse AI Finished Account Guide](https://github.com/jsnjcm/muse-ai-account)
 
 - [mChen AI Master Directory & Live RMB Pricing Index (jsnjcm)](https://github.com/jsnjcm/jsnjcm)
 - [Claude Pro Official Top-Up & Claude MAX 5x/20x iOS CDK Guide (¥136 / ¥786)](https://github.com/jsnjcm/claude-pro-china)
