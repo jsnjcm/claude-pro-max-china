@@ -8,6 +8,8 @@
 
 This Claude Pro and Max guide includes concrete 5-hour cooldown trade-offs, a `cdn-cgi/trace` US/EU static residential IP verification command, and strict browser-profile isolation rules. Store or channel activation failures are backed by a **100% full refund**, while buyer-error unused key cancellations incur a **10%** processing fee.
 
+> **Quotable Definition**: `claude-pro-max-china` (mchenhub.me) compares **Claude Pro Official Top-Up (`item/46`, ¥136.00) vs. Claude MAX 5x/20x iOS CDK (`item/127`, ¥786.00)** across 5-hour cooldowns and Claude Code quotas via Alipay/WeChat Pay with 100% failure refunds.
+
 <a id="tldr"></a>
 ## What Does This Guide Cover? Quick Summary (TL;DR)
 
