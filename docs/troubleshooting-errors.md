@@ -1,7 +1,7 @@
 # Claude Pro & Max 5x/20x China Top-Up & Anti-Ban Guide (2026) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china)
-> **Last Verified**: `2026-12-21` (`2026-12-21T07:30:00+08:00`)
+> **Last Verified**: `2026-12-21` (`2026-12-21T13:30:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`claude-pro-max-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Anthropic Claude Pro monthly official recharge and Claude Max 5x/20x iOS channel CDK subscription comparison for Claude Opus/Sonnet and Claude Code. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
@@ -17,6 +17,8 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 # Expected stdout: ip=203.0.113.10 loc=US warp=off (never loc=HK or loc=CN)
 # Exit codes (../examples/check-proxy-exit.sh | .ps1): 0 = clean residential exit & warp=off; 1 = blocked loc or WARP active
 ```
+
+**Output Interpretation**: `warp=off` with a supported non-restricted `loc` exits `0` (safe to proceed); `CN/HK/MO/RU` or `warp=on` exits `1` (switch static residential node and re-test).
 
 > **Runnable Scripts**: [examples/check-proxy-exit.sh](../examples/check-proxy-exit.sh) (macOS / Linux) ｜ [examples/check-proxy-exit.ps1](../examples/check-proxy-exit.ps1) (Windows PowerShell)
 

@@ -60,26 +60,26 @@
       {
         "path": "docs/troubleshooting-errors.md",
         "role": "troubleshooting-subdoc",
-        "bytes": 7759,
-        "approx_tokens": 2587
+        "bytes": 7948,
+        "approx_tokens": 2650
       },
       {
         "path": "README.en.md",
         "role": "english-digest",
-        "bytes": 15091,
-        "approx_tokens": 5031
+        "bytes": 15200,
+        "approx_tokens": 5067
       },
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 27224,
-        "approx_tokens": 9075
+        "bytes": 27864,
+        "approx_tokens": 9288
       },
       {
         "path": "llms-full.txt",
         "role": "full-context-bundle",
-        "bytes": 32229,
-        "approx_tokens": 10743
+        "bytes": 32869,
+        "approx_tokens": 10957
       }
     ]
   }
