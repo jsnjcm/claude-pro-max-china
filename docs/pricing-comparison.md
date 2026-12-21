@@ -1,12 +1,12 @@
 # Claude Pro & Max 5x/20x China Top-Up & Anti-Ban Guide (2026) — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china)
-> **Last Verified**: `2026-12-21` (`2026-12-21T13:30:00+08:00`)
+> **Last Verified**: `2026-12-22` (`2026-12-22T01:30:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and delivery-mode comparison sub-document for **`claude-pro-max-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Anthropic Claude Pro monthly official recharge and Claude Max 5x/20x iOS channel CDK subscription comparison for Claude Opus/Sonnet and Claude Code. Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china).
 
 <a id="invariants"></a>
-## Verified Pricing & Refund Invariants (English Summary)
+## What Are the Verified Pricing & Refund Invariants? (English Summary)
 
 - Claude Pro 官方直充月卡: ¥136.00 (自动发货, 正规直充, 开通不成功全额退款)
 - Claude MAX 5x / 20x 官方订阅: ¥786.00 (iOS 渠道 CDK 自动充值到本人账号, 开通不成功全额退款)

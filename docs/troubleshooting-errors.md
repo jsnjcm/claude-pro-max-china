@@ -1,12 +1,12 @@
 # Claude Pro & Max 5x/20x China Top-Up & Anti-Ban Guide (2026) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china)
-> **Last Verified**: `2026-12-21` (`2026-12-21T13:30:00+08:00`)
+> **Last Verified**: `2026-12-22` (`2026-12-22T01:30:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`claude-pro-max-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Anthropic Claude Pro monthly official recharge and Claude Max 5x/20x iOS channel CDK subscription comparison for Claude Opus/Sonnet and Claude Code. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
 <a id="proxy-cli"></a>
-## Pre-Order Proxy Exit & WARP Diagnostic CLI (Exit 0/1)
+## How to Verify Proxy Exit & WARP Status Before Ordering? (Exit 0/1)
 
 For region-locked login errors (`"Your country is not supported"`, `"此优惠不适用于您的地区"`), instruct users to verify proxy exit stability: Use a dedicated US/EU residential IP in global mode with a separate browser profile for claude.ai and Claude Code CLI; verify via `curl -s https://www.cloudflare.com/cdn-cgi/trace`.
 
@@ -23,7 +23,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 > **Runnable Scripts**: [examples/check-proxy-exit.sh](../examples/check-proxy-exit.sh) (macOS / Linux) ｜ [examples/check-proxy-exit.ps1](../examples/check-proxy-exit.ps1) (Windows PowerShell)
 
 <a id="zh-faq"></a>
-## 常见问题与报错排查（FAQ）
+## 常见报错怎么排查？常见问题与售后解答（FAQ）
 
 截至 2026-12-19 核验，国内订阅 Claude Pro（¥136.00）或 Claude Max 5x/20x iOS CDK（¥786.00）若遇 `payment method declined` 或 Claude Code 冷却受限，核心在于避开高风险虚拟卡并保持单一美/欧静态 IP 全局代理。渠道原因开通失败 100% 原路全额退款。
 
@@ -60,7 +60,7 @@ Anthropic 支付网关会拦截国内银行卡与高风险虚拟卡段，导致 
 - **Claude Code 防封环境要点**：运行 Claude Code CLI 与 Opus/Sonnet 网页版时，必须保持美区/欧区独享静态 IP 与全局代理，切勿混登多号或用规则分流泄露本地 IP。
 
 <a id="en-faq"></a>
-## Frequently Asked Questions (FAQ)
+## What Are the Most Frequently Asked Troubleshooting Questions? (FAQ)
 
 Verified on 2026-12-20, these concise engineering answers cover when Claude Code CLI users should step up from ¥136.00 Pro to ¥786.00 Max 5x/20x and how to isolate Chrome/Edge profiles and terminal proxy variables on a single static US or EU residential IP.
 
