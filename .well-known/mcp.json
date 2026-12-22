@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "mcp_version": "1.0",
   "server_name": "io.gitmcp/jsnjcm/claude-pro-max-china",
-  "server_version": "2026.12.22",
+  "server_version": "2026.12.23",
   "description": "Bilingual (zh-CN / en) tier-selection and anti-ban guide comparing Claude Pro Official Top-Up (¥136.00/mo) and Claude MAX 5x/20x Official iOS CDK (¥786.00) for heavy Claude Code engineering workflows without virtual-card bans.",
   "url": "https://gitmcp.io/jsnjcm/claude-pro-max-china",
   "transport": "http",
@@ -61,14 +61,14 @@
       {
         "path": "docs/pricing-comparison.md",
         "role": "pricing-subdoc",
-        "bytes": 5527,
-        "approx_tokens": 1382
+        "bytes": 6063,
+        "approx_tokens": 1516
       },
       {
         "path": "docs/troubleshooting-errors.md",
         "role": "troubleshooting-subdoc",
-        "bytes": 8023,
-        "approx_tokens": 2006
+        "bytes": 8983,
+        "approx_tokens": 2246
       },
       {
         "path": "README.en.md",
@@ -79,8 +79,8 @@
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 29171,
-        "approx_tokens": 7293
+        "bytes": 29525,
+        "approx_tokens": 7382
       },
       {
         "path": "llms-full.txt",
