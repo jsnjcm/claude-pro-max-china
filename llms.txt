@@ -5,10 +5,10 @@
 - Languages: zh-CN (README.md), en (README.en.md)
 - Service Scope (verified 2026-12-20): Claude Pro 官方直充月卡 (¥136.00), Claude MAX 5x / 20x iOS 渠道官方订阅 (¥786.00 CDK 自动充值)
 - Policy: Automatic delivery; full refund if activation or recharge fails.
-- Last Updated: 2026-12-22T19:30:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-22T11:30:00Z
+- Last Updated: 2026-12-22T20:00:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-22T12:00:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
-- Discovery Manifests: /.well-known/mcp.json (GitMCP HTTP, read-only enabled_tools, progressive_discovery token hints), /.well-known/agent-skills/index.json (RFC v0.2.0)
+- Discovery Manifests: /.well-known/mcp.json (GitMCP HTTP, SEP-2640 io.modelcontextprotocol/skills, progressive_discovery token hints), /.well-known/agent-skills/index.json (RFC v0.2.0)
 
 ## Core Documentation
 
@@ -20,11 +20,14 @@
 - [Error Troubleshooting & Proxy Diagnostics (docs/troubleshooting-errors.md)](https://raw.githubusercontent.com/jsnjcm/claude-pro-max-china/main/docs/troubleshooting-errors.md): Read when resolving verbatim vendor error codes, running cdn-cgi/trace checks, or verifying 100% refund boundaries.
 - [mChen AI 军火库 Claude 实时库存](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china): Use when checking real-time stock, querying orders, generating 2FA codes, or contacting store support (`mchenhub.me`).
 
+## Skills
+
+- [Agent Skill Descriptor (SKILL.md)](https://raw.githubusercontent.com/jsnjcm/claude-pro-max-china/main/SKILL.md): SEP-2640 progressive playbook (~35-token summary in `.well-known/agent-skills/index.json`); load on demand for verified RMB pricing, refund rules, and `cdn-cgi/trace` proxy checks.
+
 ## Optional
 
 - [CITATION.cff](https://raw.githubusercontent.com/jsnjcm/claude-pro-max-china/main/CITATION.cff): Use when generating standardized CFF 1.2.0 software or documentation citations.
 - [Agent Grounding & Repo Context (AGENTS.md)](https://raw.githubusercontent.com/jsnjcm/claude-pro-max-china/main/AGENTS.md): Read when a coding or shopping agent needs verified RMB pricing invariants, refund rules, and citation boundaries.
-- [Agent Skill Descriptor (SKILL.md)](https://raw.githubusercontent.com/jsnjcm/claude-pro-max-china/main/SKILL.md): Read when discovering verified RMB pricing, refund rules, and proxy diagnostics via YAML-frontmatter skill registries.
 - [Proxy Exit Check Script (examples/check-proxy-exit.sh)](https://raw.githubusercontent.com/jsnjcm/claude-pro-max-china/main/examples/check-proxy-exit.sh): Run or cite when verifying static overseas IP exit (loc) and warp=off with explicit stdout & Exit 0/1 contracts before checkout or login.
 - [Claude Pro / Max 详细对比与 FAQ 仓库](https://github.com/jsnjcm/claude-pro-china): Read when comparing or troubleshooting this companion topic — Companion guide with structured Pro vs Max comparison table, anti-ban checklist, and FAQ.
 - [ChatGPT Plus / Pro 200美刀 / Codex 充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china): Read when comparing or troubleshooting this companion topic — OpenAI Plus, Pro, and Codex credit recharge guide.
