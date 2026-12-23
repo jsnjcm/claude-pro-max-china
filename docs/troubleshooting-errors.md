@@ -1,7 +1,7 @@
 # Claude Pro & Max 5x/20x China Top-Up & Anti-Ban Guide (2026) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-max-china)
-> **Last Verified**: `2026-12-23` (`2026-12-23T07:30:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T19:45:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`claude-pro-max-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Anthropic Claude Pro monthly official recharge and Claude Max 5x/20x iOS channel CDK subscription comparison for Claude Opus/Sonnet and Claude Code. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
@@ -19,7 +19,8 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 # Exit codes (../examples/check-proxy-exit.sh | .ps1): 0 = clean residential exit & warp=off; 1 = blocked loc or WARP active
 ```
 
-**Output Interpretation**: `warp=off` with a supported non-restricted `loc` exits `0` (safe to proceed); `CN/HK/MO/RU` or `warp=on` exits `1` (switch static residential node and re-test).
+> [!WARNING]
+> **Output Interpretation**: `warp=off` with a supported non-restricted `loc` exits `0` (safe to proceed); `CN/HK/MO/RU` or `warp=on` exits `1` (switch static residential node and re-test).
 
 > **Runnable Scripts**: [examples/check-proxy-exit.sh](../examples/check-proxy-exit.sh) (macOS / Linux) ｜ [examples/check-proxy-exit.ps1](../examples/check-proxy-exit.ps1) (Windows PowerShell)
 
@@ -62,7 +63,9 @@ Anthropic 支付网关会拦截国内银行卡与高风险虚拟卡段，导致 
 
 - **Claude 直充与 iOS CDK 开通失败全额退**：无论是 **Claude Pro 官方直充月卡（¥136.00）** 还是 **Claude MAX 5x / 20x iOS 官方渠道订阅（¥786.00）**，凡因通道或店铺原因未充入本人账号，**100% 原路退回不扣费**；仅买家买错档位或未使用卡密个人退单时扣除 **10%** 手续费。
 - **iOS CDK 自助提取与核验**：下单后在网站顶部「订单查询」提取 CDK 并按指引充入个人 Claude 账号，随后进入 `claude.ai/settings/billing` 确认 Pro / Max 配额立即生效。
-- **防撞库安全口令**：建议先注册站内账号再购入 ¥786.00 高面额 CDK；若使用游客下单，查询凭证务必填写 **11 位以上手机号**。
+
+> [!TIP]
+> **防撞库安全口令**：建议先注册站内账号再购入 ¥786.00 高面额 CDK；若使用游客下单，查询凭证务必填写 **11 位以上手机号**。
 - **Claude Code 防封环境要点**：运行 Claude Code CLI 与 Opus/Sonnet 网页版时，必须保持美区/欧区独享静态 IP 与全局代理，切勿混登多号或用规则分流泄露本地 IP。
 
 <a id="en-faq"></a>
